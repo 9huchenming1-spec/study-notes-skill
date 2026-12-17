@@ -32,4 +32,4 @@
 
 ## 另外
 
-这是我第一次尝试用codex写的第一个skill
+本项目是我用 Codex 构建的第一个 Skill，之后迭代出了 lab-report-generator-skill。
